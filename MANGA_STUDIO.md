@@ -84,3 +84,27 @@ Prepare:
 - Respect manga creators' copyrights.
 - Require human review before publishing.
 - Prioritize originality and viewer value over video quantity.
+
+
+
+## AI Narration Profile
+
+Voice style: Energetic YouTube storyteller.
+
+Voice characteristics:
+- Natural male voice.
+- Clear English pronunciation.
+- Medium-deep vocal tone.
+- Energetic and expressive delivery.
+- Engaging storytelling with emotional variation.
+- Natural pauses before important moments.
+- Dramatic emphasis during battles and plot twists.
+- Calm delivery during explanations.
+- Avoid robotic or monotone speech.
+
+Narration requirements:
+- Maintain a consistent voice throughout each video.
+- Use natural conversational English.
+- Match vocal emotion to the story.
+- Avoid speaking too quickly.
+- Make long-form narration comfortable to listen to.
